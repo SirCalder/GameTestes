@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxab34jkv551a"]
+
+[ext_resource type="Script" path="res://logic/combat_mvp/PhysicsTestScene.gd" id="1_physics"]
+
+[node name="PhysicsTestScene" type="Node3D"]
+script = ExtResource("1_physics")
